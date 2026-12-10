@@ -45,15 +45,19 @@ header {
 .brand {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 12px;
 }
 
 .brand img {
+    display: block;
     width: 65px;
     height: 65px;
+    flex-shrink: 0;
     border-radius: 50%;
     border: 2px solid var(--gold);
     object-fit: cover;
+    object-position: center;
     background: #ffffff;
 }
 
