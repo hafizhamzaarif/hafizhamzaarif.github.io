@@ -7,7 +7,7 @@
 
 <title>Hafiz Hamza Quran Academy</title>
 
-<meta name="description" content="Hafiz Hamza Quran Academy - Learn Quran Online with Tajweed, Nazra and Hifz. Book your 3 days free trial.">
+<meta name="description" content="Learn Quran Online with Tajweed, Nazra and Hifz. Book your 3 days free trial at Hafiz Hamza Quran Academy.">
 <meta name="theme-color" content="#07152f">
 
 <style>
@@ -24,17 +24,18 @@
     --light: #f8f7f2;
 }
 
-html, body {
+html {
     width: 100%;
-    max-width: 100%;
     overflow-x: hidden;
 }
 
 body {
+    width: 100%;
     font-family: Arial, sans-serif;
     background: var(--light);
     color: #17243a;
     line-height: 1.7;
+    overflow-x: hidden;
     padding-bottom: 65px;
 }
 
@@ -59,7 +60,7 @@ header {
 
 .brand h2 {
     color: var(--gold);
-    font-size: clamp(17px, 4vw, 23px);
+    font-size: clamp(17px, 4.5vw, 23px);
     line-height: 1.4;
     overflow-wrap: anywhere;
 }
@@ -84,7 +85,7 @@ nav a:hover {
     color: var(--gold);
 }
 
-/* HOME / HERO */
+/* HERO SECTION */
 
 .hero {
     width: 100%;
@@ -108,33 +109,32 @@ nav a:hover {
 /* LOGO FRAME */
 
 .logo-frame {
-    width: 175px;
-    height: 175px;
-    max-width: 70vw;
-    max-height: 70vw;
-    margin: 0 auto;
-    padding: 0;
-    border: none;
+    width: 180px;
+    height: 180px;
+    flex: 0 0 180px;
+    border: 3px solid var(--gold);
     border-radius: 50%;
     overflow: hidden;
-    background: transparent;
+    background: var(--navy);
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 0;
+    margin: 0 auto;
 }
 
-/* ORIGINAL LOGO IMAGE */
+/* LOGO IMAGE */
 
 .logo-frame img {
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
     object-position: center center;
-    transform: none;
     margin: 0;
     padding: 0;
     border: none;
+    transform: none;
 }
 
 /* HERO TEXT */
@@ -177,7 +177,7 @@ nav a:hover {
     background: white;
 }
 
-/* SECTIONS */
+/* GENERAL SECTIONS */
 
 section {
     width: 100%;
@@ -210,11 +210,14 @@ section {
     margin-bottom: 12px;
 }
 
-/* COURSE CARDS */
+/* COURSES */
 
 .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(210px, 1fr)
+    );
     gap: 20px;
     width: 100%;
     max-width: 1100px;
@@ -228,6 +231,11 @@ section {
     border: 1px solid #eee5d1;
     border-bottom: 4px solid var(--gold);
     box-shadow: 0 5px 18px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
 }
 
 .card .icon {
@@ -239,7 +247,7 @@ section {
     margin: 10px 0;
 }
 
-/* WHY US */
+/* WHY CHOOSE US */
 
 .why {
     background: #eeeadf;
@@ -287,6 +295,12 @@ section {
     padding: 12px 20px;
     border-radius: 8px;
     font-weight: bold;
+    transition: .3s;
+}
+
+.social a:hover {
+    transform: translateY(-3px);
+    opacity: .85;
 }
 
 .whatsapp {
@@ -373,12 +387,15 @@ footer a {
     }
 
     .logo-container {
-        margin-bottom: 25px;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 25px;
     }
 
     .logo-frame {
         width: 160px;
         height: 160px;
+        flex-basis: 160px;
         margin: 0 auto;
     }
 
@@ -440,8 +457,7 @@ footer a {
         <div class="logo-frame">
             <img
                 src="Photo from Hafiz Hamza Quran Academy.jpg"
-                alt="Hafiz Hamza Quran Academy Logo"
-            >
+                alt="Hafiz Hamza Quran Academy Logo">
         </div>
     </div>
 
